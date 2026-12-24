@@ -1,0 +1,50 @@
+{
+  "name": "playwright-ts-automation",
+  "version": "1.0.0",
+  "description": "WEB API Automation Test using PlayWright with TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+
+    "test:qa": "cross-env TEST_ENV=qa playwright test",                                           
+    "test:qa:ui": "cross-env TEST_ENV=qa playwright test tests/ui",
+    "test:qa:api": "cross-env TEST_ENV=qa playwright test tests/api",
+    "test:qa:e2e": "cross-env TEST_ENV=qa playwright test tests/e2e",
+
+    "test:qa:ui:smoke": "cross-env TEST_ENV=qa playwright test --grep @smoke tests/ui",
+    "test:qa:ui:regression": "cross-env TEST_ENV=qa playwright test --grep @regression tests/ui",
+    "test:qa:api:smoke": "cross-env TEST_ENV=qa playwright test --grep @smoke tests/api",
+    "test:qa:api:regression": "cross-env TEST_ENV=qa playwright test --grep @regression tests/api",
+
+    "test:qa:headed": "cross-env TEST_ENV=qa playwright test --headed",
+    "test:qa:debug": "cross-env TEST_ENV=qa playwright test --debug",
+    "test:qa:report": "cross-env TEST_ENV=qa playwright show-report /reports/html"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chandra022/PlayWright-TS-Automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/chandra022/PlayWright-TS-Automation/issues"
+  },
+  "homepage": "https://github.com/chandra022/PlayWright-TS-Automation#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "playwright": "^1.66.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "ajv": "^8.20.0",
+    "allure-playwright": "^3.16.0",
+    "cross-env": "^10.1.0",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  }
+}
